@@ -37,3 +37,12 @@
 | shu | しゅ | シュ |
 | she | しぇ | シェ |
 | sho | しょ | ショ |
+
+# Sokuon (Small Tsu)
+"っ" and "ッ" are added whenever you repeat a consonant.
+
+## Example
+```rust
+assert_eq!("まって", "matte".hira().unwrap());
+assert_eq!("マッテ", "matte".kata().unwrap());
+```

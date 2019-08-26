@@ -46,6 +46,17 @@
 | ju |じゅ | ジュ |
 | je |じぇ | ジェ |
 | jo |じょ | ジョ |
+| ta | た | タ |
+| ti, chi | ち | チ |
+| tu, tsu | つ | ツ |
+| te | て | テ |
+| to | と | ト |
+| cha | ちゃ | チャ |
+| chu | ちゅ | チュ |
+| che | ちぇ | チェ |
+| cho | ちょ | チョ |
+| thi | てぃ  | ティ  |
+| thu | てゅ  | テュ  |
 
 # Sokuon (Small Tsu)
 "っ" and "ッ" are added whenever you repeat a consonant.

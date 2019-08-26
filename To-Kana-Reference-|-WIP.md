@@ -63,6 +63,13 @@
 | cho | ちょ | チョ |
 | thi | てぃ  | ティ  |
 | thu | てゅ  | テュ  |
+| da | だ | ダ |
+| di | ぢ | ヂ |
+| du | づ | ヅ |
+| de | で | デ |
+| do | ど | ド |
+| dhi | でぃ | ディ |
+| dhu | でゅ | デュ |
 
 # Sokuon (Small Tsu)
 "っ" and "ッ" are added whenever you repeat a consonant.

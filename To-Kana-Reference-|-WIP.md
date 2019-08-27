@@ -138,7 +138,7 @@
 | n | ん | ン |
 
 # Sokuon (Small Tsu)
-"っ" and "ッ" are added whenever you repeat a consonant.
+"っ" and "ッ" are added whenever you repeat a consonant (excluding "n").
 
 ## Example
 ```rust

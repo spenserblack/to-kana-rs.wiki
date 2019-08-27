@@ -1,5 +1,3 @@
-**This is not yet the full list of supported inputs**
-
 | English | Hiragana | Katakana |
 | :---: | :---: | :---: |
 | , | 、 | 、 |
